@@ -141,20 +141,6 @@ const PROJECTS = [
     contribution: "",
     future: [],
   },
-  {
-    id: "fairmoto",
-    name: "FairMoto",
-    badge: "Concept",
-    short: "An AI-powered bike price discovery concept that helps users explore motorcycle prices based on their location.",
-    tech: ["Python", "GPS integration", "AI"],
-    github: null,
-    visual: "location",
-    problem: "Motorcycle prices vary by place, and it is hard to know what a fair price looks like nearby.",
-    solution: "A concept that uses the user's location to explore bike prices around them, with a Python-based backend and AI functionality.",
-    features: ["Location-based discovery", "GPS integration", "Nearby bike price exploration", "Python-based backend and AI functionality"],
-    contribution: "",
-    future: [],
-  },
 ];
 
 const FLAGSHIP_STEPS = [
