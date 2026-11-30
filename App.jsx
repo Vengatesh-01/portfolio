@@ -66,7 +66,7 @@ const STAGES = [
     label: "Intelligent Apps", title: "Intelligent Applications",
     blurb: "Packaging models into things people can use: APIs, web interfaces and mobile apps.",
     tech: ["FastAPI", "Streamlit", "MongoDB", "REST APIs"],
-    seen: "Reelio, YouTube automation system, FairMoto",
+    seen: "Reelio, YouTube automation system",
   },
 ];
 
@@ -833,12 +833,12 @@ function Projects() {
   const [trigger, setTrigger] = useState(null);
   const openIt = (p, el) => { setTrigger(el); setOpen(p); };
   const [flag, ...rest] = PROJECTS;
-  const cls = (i) => "p3" + (i === 2 ? " wide-md" : "");
+  const cls = () => "p2";
   return (
     <section id="projects" className="sec">
       <div className="wrap">
         <h2 className="h2">Featured projects</h2>
-        <p className="lead">Four projects across generative AI, mobile and automation. Open any card for the full breakdown.</p>
+        <p className="lead">Three projects across generative AI, mobile and automation. Open any card for the full breakdown.</p>
         <div className="pgrid" style={{ marginTop: "2.25rem" }}>
           <Flagship p={flag} onOpen={openIt} />
           {rest.map((p, i) => <ProjectCard key={p.id} p={p} cls={cls(i)} onOpen={openIt} />)}
